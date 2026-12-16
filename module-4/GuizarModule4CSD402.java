@@ -1,6 +1,6 @@
 /*
 Samuel Guizar
-11/7/26
+Originally 11/7/26, Edited 12/16/26
 Module 4 Assignment
 */
 
@@ -47,8 +47,14 @@ public class GuizarModule4CSD402 {
         System.out.println("\nAverage: " + average(doubleArray));
     }
 
-    //Calculate the average of short array
+    //Calculate average of short array
     public static short average(short[] array) {
+
+        if (array == null || array.length == 0) {
+            System.out.println("Error: Array is empty or null.");
+            return 0;
+        }
+
         short total = 0;
 
         for (short number : array) {
@@ -58,8 +64,14 @@ public class GuizarModule4CSD402 {
         return (short) (total / array.length);
     }
 
-    //Calculate the average of int array
+    //Calculate average of int array
     public static int average(int[] array) {
+
+        if (array == null || array.length == 0) {
+            System.out.println("Error: Array is empty or null.");
+            return 0;
+        }
+
         int total = 0;
 
         for (int number : array) {
@@ -69,8 +81,14 @@ public class GuizarModule4CSD402 {
         return total / array.length;
     }
 
-    //Calculate the average of long array
+    //Calculate average of long array
     public static long average(long[] array) {
+
+        if (array == null || array.length == 0) {
+            System.out.println("Error: Array is empty or null.");
+            return 0;
+        }
+
         long total = 0;
 
         for (long number : array) {
@@ -80,8 +98,14 @@ public class GuizarModule4CSD402 {
         return total / array.length;
     }
 
-    //Calculate the average of double array
+    //Calculate average of double array
     public static double average(double[] array) {
+
+        if (array == null || array.length == 0) {
+            System.out.println("Error: Array is empty or null.");
+            return 0;
+        }
+
         double total = 0;
 
         for (double number : array) {
